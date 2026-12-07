@@ -1,0 +1,7 @@
+APK Easy Tool로 기존 안드로이드 런처/웹뷰 APK를 V20 DeX 프리폼 모드로 개조하는 방법
+
+1. APK Easy Tool 실행 후 개조할 기존 .apk 파일(예: 경량 브라우저 또는 홈 런처 APK)을 선택하고 [Decompile]을 클릭합니다.
+2. [Decompile directory]를 열어 AndroidManifest.xml 파일을 찾습니다.
+3. V20 Desk 앱 -> [V20 DeX 언락 & APK 센터] -> [APK Easy Tool 매니페스트 자동 패치기]에 기존 AndroidManifest.xml 내용을 붙여넣고 [V20 DeX 패치 적용]을 누릅니다.
+4. 패치된 AndroidManifest.xml을 저장해 덮어씌운 뒤, APK Easy Tool에서 [Compile] -> [Sign APK]를 실행합니다.
+5. 생성된 서명 APK를 LG V20에 설치하고, ADB 언락(.bat)으로 프리폼 모드를 켜면 모든 앱이 PC 창 모드로 동작합니다.
